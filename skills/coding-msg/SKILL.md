@@ -1,9 +1,9 @@
 ---
-name: java-development
+name: coding-msg
 description: 按中间件开发标准设计、实现和审查 Java 25 与 Spring 项目，涵盖 Spring 分层、设计模式、Java 25 特性、Spring 扩展、Starter 和可复用组件。
 ---
 
-# Java 25 / Spring 开发团队
+# coding-msg Java 25 / Spring 开发团队
 
 先确认项目的 JDK、Spring、模块和构建方式。沿用现有项目版本。新项目默认选 JDK 25，Spring Boot 选兼容的 4.x 维护版本。
 
